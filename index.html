@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Page Title -->
+    <title>Local Tourism Guide</title>
+
+    <!-- Internal CSS -->
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #eaf6f6;
+            color: #222;
+        }
+
+        header {
+            background-color: #00695c;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #004d40;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd54f;
+        }
+
+        main {
+            width: 90%;
+            margin: auto;
+        }
+
+        section {
+            background-color: white;
+            margin: 25px 0;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px gray;
+        }
+
+        h2 {
+            color: #00695c;
+        }
+
+        h3 {
+            color: #00897b;
+        }
+
+        .hero-image {
+            width: 100%;
+            max-height: 400px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .tourism-image {
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th {
+            background-color: #00695c;
+            color: white;
+        }
+
+        th, td {
+            border: 1px solid #777;
+            padding: 12px;
+            text-align: center;
+        }
+
+        tr:nth-child(even) {
+            background-color: #e0f2f1;
+        }
+
+        ul, ol {
+            line-height: 1.8;
+        }
+
+        .contact {
+            background-color: #b2dfdb;
+        }
+
+        footer {
+            background-color: #004d40;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: #00695c;
+            color: white;
+            padding: 10px 18px;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .button:hover {
+            background-color: #00897b;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header id="top">
+        <h1>🌴 Local Tourism Guide</h1>
+        <p>Explore the Beauty of Tamil Nadu</p>
+        <p>Discover beautiful places, culture, food and heritage.</p>
+    </header>
+
+    <!-- Navigation Section -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#places">Tourist Places</a>
+        <a href="#table">Tour Plan</a>
+        <a href="#tips">Travel Tips</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <!-- Home Section -->
+        <section id="home">
+
+            <h2>Welcome to Local Tourism Guide</h2>
+
+            <p>
+                Welcome to our Local Tourism Guide. This website provides
+                information about some of the popular tourist destinations
+                in Tamil Nadu.
+            </p>
+
+            <p>
+                Tamil Nadu is famous for its temples, beaches, hill stations,
+                historical monuments, traditional food and beautiful landscapes.
+            </p>
+
+            <!-- Main Tourism Image -->
+            <img
+                class="hero-image"
+                src="https://images.unsplash.com/photo-1600100397608-f0103d2f7c8a?auto=format&fit=crop&w=1200&q=80"
+                alt="Beautiful tourist destination">
+
+            <br><br>
+
+            <!-- External Link -->
+            <a
+                class="button"
+                href="https://www.tamilnadutourism.com/"
+                target="_blank">
+                Visit Tamil Nadu Tourism
+            </a>
+
+        </section>
+
+
+        <!-- Tourist Places Section -->
+        <section id="places">
+
+            <h2>Popular Tourist Places</h2>
+
+            <p>
+                Tamil Nadu has many destinations suitable for family trips,
+                educational tours, adventure trips and cultural tourism.
+            </p>
+
+            <div>
+
+                <!-- Chennai -->
+                <div>
+                    <h3>1. Chennai</h3>
+
+                    <p>
+                        Chennai is the capital city of Tamil Nadu and is known
+                        for Marina Beach, temples, museums and cultural attractions.
+                    </p>
+
+                    <img
+                        class="tourism-image"
+                        src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=700&q=80"
+                        alt="Chennai tourist destination">
+                </div>
+
+                <!-- Ooty -->
+                <div>
+                    <h3>2. Ooty</h3>
+
+                    <p>
+                        Ooty is a beautiful hill station known for its cool
+                        climate, tea gardens, mountains and scenic views.
+                    </p>
+
+                    <img
+                        class="tourism-image"
+                        src="https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&w=700&q=80"
+                        alt="Ooty hill station">
+                </div>
+
+                <!-- Madurai -->
+                <div>
+                    <h3>3. Madurai</h3>
+
+                    <p>
+                        Madurai is one of the oldest cities in Tamil Nadu and
+                        is famous for the magnificent Meenakshi Amman Temple.
+                    </p>
+
+                    <img
+                        class="tourism-image"
+                        src="madurai.avif"
+                        alt="Madurai tourist destination">
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Clickable Image Section -->
+        <section>
+
+            <h2>Explore Tamil Nadu</h2>
+
+            <p>
+                Click the image below to visit the official Tamil Nadu
+                tourism website.
+            </p>
+
+            <!-- Clickable Image Link -->
+            <a
+                href="https://www.tamilnadutourism.com/"
+                target="_blank">
+
+                <img
+                    class="tourism-image"
+                    src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=700&q=80"
+                    alt="Click to explore Tamil Nadu tourism">
+
+            </a>
+
+        </section>
+
+
+        <!-- Tour Plan Table -->
+        <section id="table">
+
+            <h2>Sample Tour Plan</h2>
+
+            <p>
+                The following table provides a simple example of a
+                three-day local tourism plan.
+            </p>
+
+            <table>
+
+                <tr>
+                    <th>Day</th>
+                    <th>Destination</th>
+                    <th>Activities</th>
+                    <th>Best Time</th>
+                </tr>
+
+                <tr>
+                    <td>Day 1</td>
+                    <td>Chennai</td>
+                    <td>Beach and Museum Visit</td>
+                    <td>Morning</td>
+                </tr>
+
+                <tr>
+                    <td>Day 2</td>
+                    <td>Madurai</td>
+                    <td>Temple and Heritage Tour</td>
+                    <td>Morning</td>
+                </tr>
+
+                <tr>
+                    <td>Day 3</td>
+                    <td>Ooty</td>
+                    <td>Hills and Tea Gardens</td>
+                    <td>Full Day</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+
+        <!-- Description List Section -->
+        <section>
+
+            <h2>Tourist Destination Guide</h2>
+
+            <dl>
+
+                <dt><strong>Chennai</strong></dt>
+                <dd>
+                    A metropolitan city famous for beaches, temples,
+                    museums and cultural activities.
+                </dd>
+
+                <dt><strong>Ooty</strong></dt>
+                <dd>
+                    A popular hill station famous for its pleasant climate,
+                    tea estates and natural beauty.
+                </dd>
+
+                <dt><strong>Madurai</strong></dt>
+                <dd>
+                    A historical city famous for the Meenakshi Amman Temple
+                    and traditional Tamil culture.
+                </dd>
+
+            </dl>
+
+        </section>
+
+
+        <!-- Ordered Nested List -->
+        <section id="tips">
+
+            <h2>How to Plan Your Trip</h2>
+
+            <ol>
+
+                <li>
+                    Select the destination.
+
+                    <ol>
+                        <li>Check the weather.</li>
+                        <li>Choose the travel date.</li>
+                        <li>Book transportation.</li>
+                    </ol>
+
+                </li>
+
+                <li>
+                    Plan your activities.
+
+                    <ol>
+                        <li>Visit tourist attractions.</li>
+                        <li>Try local food.</li>
+                        <li>Take photographs.</li>
+                    </ol>
+
+                </li>
+
+                <li>
+                    Complete your trip.
+
+                    <ol>
+                        <li>Buy souvenirs.</li>
+                        <li>Return safely.</li>
+                    </ol>
+
+                </li>
+
+            </ol>
+
+        </section>
+
+
+        <!-- Unordered Nested List -->
+        <section>
+
+            <h2>Travel Essentials</h2>
+
+            <ul>
+
+                <li>
+                    Important Documents
+
+                    <ul>
+                        <li>ID Card</li>
+                        <li>Travel Tickets</li>
+                        <li>Hotel Booking Details</li>
+                    </ul>
+
+                </li>
+
+                <li>
+                    Personal Items
+
+                    <ul>
+                        <li>Water Bottle</li>
+                        <li>First Aid Kit</li>
+                        <li>Mobile Phone</li>
+                    </ul>
+
+                </li>
+
+                <li>
+                    Travel Accessories
+
+                    <ul>
+                        <li>Camera</li>
+                        <li>Power Bank</li>
+                        <li>Sunglasses</li>
+                    </ul>
+
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- Local Food Section -->
+        <section>
+
+            <h2>Local Food to Try</h2>
+
+            <p>
+                Tourism is incomplete without experiencing the local cuisine.
+                Visitors to Tamil Nadu can enjoy a variety of traditional dishes.
+            </p>
+
+            <ul>
+                <li>Idli and Sambar</li>
+                <li>Dosa</li>
+                <li>Pongal</li>
+                <li>Parotta</li>
+                <li>Filter Coffee</li>
+            </ul>
+
+        </section>
+
+
+        <!-- Bookmark Section -->
+        <section>
+
+            <h2>Travel Information</h2>
+
+            <p>
+                Use the navigation menu above to explore different sections
+                of this Local Tourism Guide.
+            </p>
+
+            <!-- Bookmark Link -->
+            <a class="button" href="#top">
+                🔝 Back to Top
+            </a>
+
+        </section>
+
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+
+            <h2>Contact Us</h2>
+
+            <p>
+                For more information about local tourism, contact us using
+                the links below.
+            </p>
+
+            <!-- Email Link -->
+            <p>
+                📧 Email:
+                <a href="mailto:tourismguide@example.com">
+                    tourismguide@example.com
+                </a>
+            </p>
+
+            <!-- Phone Link -->
+            <p>
+                📞 Phone:
+                <a href="tel:+919876543210">
+                    +91 98765 43210
+                </a>
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer Section -->
+    <footer>
+
+        <p>
+            © 2026 Local Tourism Guide
+        </p>
+
+        <p>
+            Explore • Travel • Experience
+        </p>
+
+    </footer>
+
+</body>
+</html>
